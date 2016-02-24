@@ -27,7 +27,7 @@ Here are listed the tasks for implementing the calibration approaches and data p
 ## 2nd approach: projection on links
 
 - implementation
-- [ ] initial implementation on Matlab
+- [x] initial implementation on Matlab
 - [ ] same sanity tests: plot and check measured and estimated data
 - current issues:
 
